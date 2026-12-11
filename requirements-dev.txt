@@ -1,0 +1,11 @@
+pytest
+pytest-mock
+requests
+beautifulsoup4
+holidays
+icalendar
+python-dateutil
+pyyaml
+pandas
+pdfplumber
+reportlab

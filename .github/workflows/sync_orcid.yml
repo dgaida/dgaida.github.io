@@ -6,11 +6,17 @@ on:
     - cron: '0 3 1 1 *'
   workflow_dispatch:  # Ermöglicht manuelles Auslösen
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
+      issues: write
     
     steps:
     - name: Checkout repository
@@ -40,3 +46,12 @@ jobs:
         git add _publications/ _data/cv.json
         git diff --staged --quiet || git commit -m "Auto-update publications and CV from ORCID"
         git push
+
+    - name: Open issue on failure
+      if: failure()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh issue create --repo "$GITHUB_REPOSITORY" \
+          --title "Workflow failed: ${{ github.workflow }}" \
+          --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

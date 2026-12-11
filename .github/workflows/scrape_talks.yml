@@ -9,11 +9,17 @@ on:
       - 'talkmap.py'
       - '.github/workflows/scrape_talks.yml'
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
+      issues: write
 
     steps:
     - uses: actions/checkout@v6
@@ -43,3 +49,12 @@ jobs:
         else
           echo "No changes to commit"
         fi
+
+    - name: Open issue on failure
+      if: failure()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh issue create --repo "$GITHUB_REPOSITORY" \
+          --title "Workflow failed: ${{ github.workflow }}" \
+          --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

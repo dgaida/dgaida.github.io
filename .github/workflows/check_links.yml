@@ -9,12 +9,29 @@ on:
     - cron: '0 0 1 * *'  # Monatlich
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
       - name: Check broken links
         uses: lycheeverse/lychee-action@v2
         with:
           args: --verbose --no-progress --root-dir . --exclude-path "_includes/" --exclude-path "_layouts/" --exclude "\{\{.*\}\}" --exclude "https://scholar.google.de/.*" --exclude "https://www.researchgate.net/.*" --exclude "https://math.codidact.com/.*" --exclude "http://localhost:4000/.*" --accept 200..=206,429,999 './**/*.md' './**/*.html'
+      - name: Open issue on failure
+        if: failure() && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Workflow failed: ${{ github.workflow }}" \
+            --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
