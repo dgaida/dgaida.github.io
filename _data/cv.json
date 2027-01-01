@@ -9,7 +9,7 @@
       "address": "",
       "postalCode": "",
       "city": "Gummersbach, Germany",
-      "countryCode": "DE",
+      "countryCode": "US",
       "region": ""
     },
     "profiles": [
@@ -42,6 +42,15 @@
   },
   "work": [
     {
+      "company": "TH K\u00f6ln",
+      "position": "Professor f\u00fcr Cyber-Physische Systeme",
+      "website": "",
+      "startDate": "2021",
+      "endDate": "present",
+      "summary": "",
+      "highlights": []
+    },
+    {
       "company": "Hahn-Schickard",
       "position": "Gruppenleiter K\u00fcnstliche Intelligenz",
       "website": "",
@@ -49,7 +58,6 @@
       "endDate": "2021",
       "summary": "",
       "highlights": [
-        "Experte f\u00fcr Maschinelles Lernen und Computer Vision",
         "Projektleitung und -akquise im Bereich KI",
         "Aufbau und Leitung der 7-k\u00f6pfigen KI Forschungsgruppe"
       ]
@@ -61,10 +69,7 @@
       "startDate": "2016",
       "endDate": "2018",
       "summary": "",
-      "highlights": [
-        "Experte f\u00fcr Maschinelles Lernen und Computer Vision",
-        "Projektleitung und -akquise im Bereich Sensorfusion"
-      ]
+      "highlights": []
     },
     {
       "company": "University of Western Ontario / Trojan Technologies",
@@ -82,10 +87,7 @@
       "startDate": "2009",
       "endDate": "2016",
       "summary": "",
-      "highlights": [
-        "Experte f\u00fcr Maschinelles Lernen und Computer Vision",
-        "Projektleitung und -arbeit f\u00fcr acht Forschungsprojekte"
-      ]
+      "highlights": []
     }
   ],
   "education": [
@@ -93,7 +95,7 @@
       "institution": "Leiden University",
       "area": "Promotion der Informatik",
       "studyType": "",
-      "startDate": "2009",
+      "startDate": "",
       "endDate": "2014",
       "gpa": null,
       "courses": []
@@ -102,7 +104,7 @@
       "institution": "Fachhochschule D\u00fcsseldorf",
       "area": "Master of Science in Elektro- und Informationstechnik",
       "studyType": "",
-      "startDate": "2006",
+      "startDate": "",
       "endDate": "2009",
       "gpa": null,
       "courses": []
@@ -111,7 +113,7 @@
       "institution": "Fachhochschule K\u00f6ln",
       "area": "Bachelor of Science in Elektrotechnik",
       "studyType": "",
-      "startDate": "2003",
+      "startDate": "",
       "endDate": "2006",
       "gpa": null,
       "courses": []
@@ -405,43 +407,78 @@
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
+      "name": "Synergizing Language Models and Biogas Plant Control: A GPT-4 Approach",
+      "event": "8th IWA World Conference on Anaerobic Digestion",
+      "date": "2024-06-04",
+      "location": "Istanbul, Turkey",
       "description": ""
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
+      "name": "Entwicklung intelligenter autonomer Assistenten",
+      "event": "Konrad-Adenauer-Stiftung: 22. Fachschaftstreffen MINT - Zukunft gestalten durch KI",
+      "date": "2025-06-28",
+      "location": "Dresden, Germany",
+      "description": ""
+    },
+    {
+      "name": "Natural-Language Robot Manipulation via MCP: An Integrated Framework for Vision-Guided Pick-and-Place Automation",
+      "event": "9th Machine Learning for Cyber Physical Systems (ML4CPS) Conference",
+      "date": "2026-03-20",
+      "location": "Berlin, Germany",
       "description": ""
     }
   ],
   "teaching": [
     {
-      "course": "Künstliche Intelligenz",
-      "institution": "TH Köln, Institut für Informatik",
+      "course": "K\u00fcnstliche Intelligenz",
+      "institution": "TH K\u00f6ln, Institut f\u00fcr Informatik",
       "date": "2021-10-01",
       "role": "Undergraduate course",
       "description": ""
     },
     {
+      "course": "Deep Learning, Machine Learning und K\u00fcnstliche Intelligenz",
+      "institution": "TH K\u00f6ln, Institut f\u00fcr Informatik",
+      "date": "2022-04-01",
+      "role": "Undergraduate course",
+      "description": ""
+    },
+    {
       "course": "Algorithmik",
-      "institution": "TH Köln, Institut für Informatik",
+      "institution": "TH K\u00f6ln, Institut f\u00fcr Informatik",
       "date": "2022-10-01",
+      "role": "Undergraduate course",
+      "description": ""
+    },
+    {
+      "course": "Cyber-Physische Systeme",
+      "institution": "TH K\u00f6ln, Institut f\u00fcr Informatik",
+      "date": "2023-04-01",
+      "role": "Undergraduate course",
+      "description": ""
+    },
+    {
+      "course": "Mensch-zentrierte K\u00fcnstliche Intelligenz",
+      "institution": "TH K\u00f6ln, Institut f\u00fcr Informatik und Wirtschaftsinformatik",
+      "date": "2025-10-01",
       "role": "Undergraduate course",
       "description": ""
     }
   ],
   "portfolio": [
     {
-      "name": "Portfolio item number 1",
+      "name": "Development of autonomous intelligent systems",
       "category": "portfolio",
       "date": "",
       "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "description": "I am working on a framework that enables robots to follow natural-language instructions by combining large language models with real-time perception, spatial reasoning, and robot control through a modular tool-based system. \n\n<iframe width=\"32%\" height=\"22\" src=\"https://www.youtube.com/embed/UqnlQGJjy4U\" frameborder=\"0\" allowfullscreen></iframe>\n"
+    },
+    {
+      "name": "Verbundvorhaben: Intelligenter Virtueller Betriebsassistent zur Optimierung landwirtschaftlicher Biogasanlagen durch ein Large Multimodal Model",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Im Projekt entwickeln wir einen intelligenten, virtuellen Betriebsassistenten auf Basis eines multimodalen KI-Modells, der die Substratzufuhr in Biogasanlagen automatisch optimiert und eine flexible, effiziente Stromeinspeisung erm\u00f6glicht. Durch modellbasierte pr\u00e4diktive Regelung, KI-gest\u00fctzte Zustandssch\u00e4tzung und eine sprachbasierte Benutzeroberfl\u00e4che wird der Anlagenbetrieb vereinfacht, nachhaltiger gestaltet und in realen Biogasanlagen validiert.<br/><img src='/images/500x300.png'>"
     }
   ]
 }
